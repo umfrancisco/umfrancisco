@@ -1,7 +1,7 @@
 <h2>Hi, I'm Francisco</h2>
 <h3>About me</h3>
 
-- Full Stack developer focused on TypeScript + React + Java  + Spring Boot
+- Full Stack developer focused on Java  + Spring Boot + React + TypeScript
 - Strong interest in system design, APIs, and databases
 - Experience building RESTful services and data pipelines
 - Currently improving skills in distributed systems & cloud
