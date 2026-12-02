@@ -1,5 +1,5 @@
-## Hi, I'm Francisco
-### About me
+## Hi, I'm Francisco  
+### About me  
 
 - Full Stack developer focused on Java  + Spring Boot + React + TypeScript
 - Strong interest in system design, APIs, and databases
@@ -45,4 +45,4 @@
 
 - Junior Full Stack Developer opportunities
 - Collaborative teams with strong engineering culture
-- Opportunities to grow in JavaScript, TypeScript and React
+- Opportunities to grow in Full Stack or Backend Development
