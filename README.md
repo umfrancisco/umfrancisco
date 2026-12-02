@@ -1,5 +1,5 @@
-<h2>Hi, I'm Francisco</h2>
-<h3>About me</h3>
+## Hi, I'm Francisco
+### About me
 
 - Full Stack developer focused on Java  + Spring Boot + React + TypeScript
 - Strong interest in system design, APIs, and databases
